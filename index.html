@@ -192,6 +192,9 @@
   .feat h3{font-family:var(--serif);font-weight:600;font-size:25px;color:var(--ink);margin:15px 0 8px;}
   .feat p{font-size:15.5px;color:var(--text);line-height:1.62;max-width:660px;}
   @media(max-width:820px){.feat{padding:26px 22px;}}
+  /* raster-skärmdumpar: begränsa bredden så små bilder inte skalas upp suddigt */
+  .fig.narrow-shot{max-width:320px;margin-left:auto;margin-right:auto;}
+  .fig.mid-shot{max-width:600px;margin-left:auto;margin-right:auto;}
 </style>
 </head>
 <body>
@@ -321,6 +324,14 @@
         <div>
           <h3>Ladda ner Obsidian och skapa en vault</h3>
           <p>Ladda ner <a href="https://obsidian.md" target="_blank" rel="noopener">obsidian.md</a>. Det är gratis och finns för dator och mobil. Första gången du öppnar det skapar du en <b>vault</b>, vilket bara är en vanlig mapp på din dator. Döp den till <b>second brain</b>, eller vad du vill. Här inne kommer allt att bo.</p>
+          <figure class="fig narrow-shot reveal">
+            <img src="images/steg1-ladda-ner.jpg" alt="Obsidians nedladdningssida med knappen Download for Windows markerad i rött">
+            <figcaption>Steg 1 · ladda ner Obsidian</figcaption>
+          </figure>
+          <figure class="fig reveal">
+            <img src="images/steg1-vault.png" alt="Obsidian skapar en lokal vault, fältet för vault-namn markerat i rött">
+            <figcaption>Steg 1 · döp din vault och klicka Create</figcaption>
+          </figure>
           <div class="note blue"><span class="lb"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg></span><span>Allt sparas som vanliga textfiler på <b>din egen dator</b>. Inget moln, inget krångel. Filerna är dina.</span></div>
         </div>
       </div>
@@ -330,7 +341,11 @@
         <div class="step-n">2</div>
         <div>
           <h3>Öppna mappen i Claude Code</h3>
-          <p>Öppna <b>Claude Code</b> och starta en ny session. Peka den på mappen du nyss skapade. Nu kan Claude läsa allt som ligger där, och den frågar alltid om lov innan den läser eller ändrar en fil, så du har full koll.</p>
+          <p>Öppna <b>Claude Code</b> och starta en ny session. Peka den på mappen du nyss skapade. Nu kan Claude läsa allt som ligger där, och den frågar alltid om lov innan den läser eller ändrar en fil, så du har full koll. Det är i textrutan du skriver till den.</p>
+          <figure class="fig mid-shot reveal">
+            <img src="images/steg2-chattruta.png" alt="Textrutan i Claude Code där du skriver, markerad i rött">
+            <figcaption>Steg 2 · här skriver du i Claude Code</figcaption>
+          </figure>
           <p>Vet du inte var mappen ligger? Du hittar sökvägen inne i Obsidians inställningar.</p>
           <div class="note blue"><span class="lb"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v4M12 18v4M4.9 4.9l2.8 2.8M16.3 16.3l2.8 2.8M2 12h4M18 12h4M4.9 19.1l2.8-2.8M16.3 7.7l2.8-2.8"/></svg></span><span>Claude Code ingår i din Claude, samma konto du redan använder. Ett <b>gratis tillägg</b> som gör Claude till en del av din dator i stället för bara en chatt. Lika användbart privat som för ett företag.</span></div>
         </div>
@@ -342,6 +357,11 @@
         <div>
           <h3>Ge den Karpathys system och säg åt den att bygga</h3>
           <p>Nu ger du Claude ritningen. <b>Andrej Karpathy</b>, en av de mest kända AI-forskarna i världen, la ut ett litet system för exakt det här: hur en AI ska bygga och sköta en kunskapsbas åt dig. Klistra in länken i samma session och säg åt Claude att läsa och bygga det.</p>
+
+          <figure class="fig reveal">
+            <img src="images/steg3-github.png" alt="Karpathys llm-wiki.md-sida på GitHub med över 5000 stjärnor">
+            <figcaption>Karpathys system · llm-wiki.md på GitHub</figcaption>
+          </figure>
 
           <figure class="fig illus wide reveal">
             <svg viewBox="0 0 640 340" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Systemets tre lager: raw, wiki och schema">
@@ -402,6 +422,10 @@
             <pre>Läs igenom det här systemet och implementera det i den här mappen:
 https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f</pre>
           </div>
+          <figure class="fig reveal">
+            <img src="images/steg3-prompt.png" alt="Prompten inskriven i Claude Code: Läs denna och implementera den, med Karpathy-länken">
+            <figcaption>Steg 3 · så ser det ut i Claude Code</figcaption>
+          </figure>
         </div>
       </div>
 
